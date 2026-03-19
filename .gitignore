@@ -1,0 +1,14 @@
+
+*.tfvars
+*.zip
+*.jar
+# Local .terraform folder
+.terraform/
+**/.terraform/
+**/UserProfileApp/.terraform/
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Crash logs
+crash.log
